@@ -1,9 +1,9 @@
-<a id="1"></a>
+<a name="1"></a>
 #1 概述
 
 PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可高度定制化和二次开发，为 Android 开发者提供了简单、快捷的接口，帮助开发者在 Android 平台上快速开发播放器应用。
 
-<a id="1.1"></a>
+<a name="1.1"></a>
 ##1.1 功能及版本号
 
 | 功能/接口              | 描述                                       | 版本        |
@@ -27,7 +27,7 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 | 支持 ARMv7a 芯片体系架构   | 无                                        | v1.0.0(+) |
 | VideoView          | 基于 SurfaceView 的播放控件（注：从 v1.2.0 开始被标记为 Deprecated，并使用 PLVideoView 代替） | v1.0.0(+) |
 
-<a id="1.2"></a>
+<a name="1.2"></a>
 ##1.2 特性
 - Android Min API 9
 - 支持 RTMP 和 HLS 协议的直播流媒体播放
@@ -48,7 +48,7 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 - 可高度定制化的 `MediaController`
 - 支持 ARM, ARMv7a, ARM64v8a, X86 主流芯片体系架构
 
-<a id="2"></a>
+<a name="2"></a>
 #2 阅读对象
 
 本文档为技术文档，需要阅读者：
@@ -56,21 +56,21 @@ PLDroidPlayer 是一个适用于 Android 平台的音视频播放器 SDK，可�
 - 具有基本的 Android 开发能力
 - 准备接入七牛云直播
 
-<a id="3"></a>
+<a name="3"></a>
 #3 开发准备
 
-<a id="3.1"></a>
+<a name="3.1"></a>
 ##3.1 设备以及系统
 
 - 系统要求：Android 2.3 (API 9) 及其以上
 
-<a id="3.2"></a>
+<a name="3.2"></a>
 ##3.2 前置条件
 
 - 已注册七牛帐号
 - 通过 pili@qiniu.com 申请并已开通直播权限（portal 地址）
 
-<a id="3.3"></a>
+<a name="3.3"></a>
 ##3.3 混淆
 
 为了保证正常使用 SDK ，请在 proguard-rules.pro 文件中添加以下代码：
